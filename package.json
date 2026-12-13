@@ -1,0 +1,64 @@
+{
+  "name": "retail-management-system",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "expo": "~59.0.1",
+    "expo-constants": "~59.0.0",
+    "expo-dev-client": "~59.0.1",
+    "expo-linking": "~59.0.0",
+    "expo-router": "~59.0.1",
+    "expo-status-bar": "~59.0.0",
+    "react": "19.3.0",
+    "react-native": "0.89.0",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint": "~9.39.5",
+    "eslint-config-expo": "~59.0.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "3.10.2",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "build:android:dev:local": "node scripts/build.mjs android development local",
+    "build:android:dev:cloud": "node scripts/build.mjs android development cloud",
+    "build:android:preview:local": "node scripts/build.mjs android preview local",
+    "build:android:preview:cloud": "node scripts/build.mjs android preview cloud",
+    "build:android:prod:local": "node scripts/build.mjs android production local",
+    "build:android:prod:cloud": "node scripts/build.mjs android production cloud",
+    "build:android:prod-apk:local": "node scripts/build.mjs android prod-apk local",
+    "build:android:prod-apk:cloud": "node scripts/build.mjs android prod-apk cloud",
+    "build:ios:dev:local": "node scripts/build.mjs ios development local",
+    "build:ios:dev:cloud": "node scripts/build.mjs ios development cloud",
+    "build:ios:preview:local": "node scripts/build.mjs ios preview local",
+    "build:ios:preview:cloud": "node scripts/build.mjs ios preview cloud",
+    "build:ios:prod:local": "node scripts/build.mjs ios production local",
+    "build:ios:prod:cloud": "node scripts/build.mjs ios production cloud",
+    "build:ios:simulator:local": "node scripts/build.mjs ios simulator local",
+    "build:ios:simulator:cloud": "node scripts/build.mjs ios simulator cloud",
+    "lint": "expo lint --max-warnings 0",
+    "lint:fix": "expo lint --fix --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "validate": "pnpm typecheck && pnpm lint && pnpm format:check",
+    "deps:check": "expo install --check",
+    "doctor:expo": "pnpm dlx expo-doctor@1.21.9"
+  },
+  "engines": {
+    "node": "26.x",
+    "pnpm": "12.x"
+  },
+  "packageManager": "pnpm@12.11.2",
+  "prettier": {
+    "singleQuote": true,
+    "trailingComma": "all"
+  },
+  "private": true
+}

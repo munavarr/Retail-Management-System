@@ -1,0 +1,46 @@
+# Dependencies and generated Expo files
+node_modules/
+.expo/
+dist/
+expo-env.d.ts
+
+# Generated native projects and build artifacts
+/android/
+/ios/
+/artifacts/
+.kotlin/
+*.ipa
+*.apk
+*.aab
+*.orig.*
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+credentials.json
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# Tooling, logs, and operating system files
+.metro-health-check*
+*.tsbuildinfo
+*.log
+.DS_Store
+# Testing
+coverage/
+
+# Additional build and debugging files
+*.hprof
+*.xcarchive
+*.dSYM/
+
+# Temporary files
+*.tmp
+*.swp
+Thumbs.db
