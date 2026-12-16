@@ -4,6 +4,7 @@
 
 - Discuss and obtain approval for each new implementation separately. Complete the authorized task and stop; do not add future features or make unrelated architecture decisions.
 - Keep the Android/iOS-only Expo application simple, maintainable, reliable, secure, accessible, modular, extensible, testable, and lightweight.
+- Keep animations quick, responsive, and as smooth as possible. Use short, purposeful transitions, avoid delays and unnecessary animation work, and respect system reduced-motion preferences.
 - Use pnpm consistently and retain one pnpm lockfile. Prefer stable, officially compatible dependencies; avoid unnecessary packages, abstractions, configuration files, and refactoring.
 - Preserve Expo and Router framework requirements. Do not manually modify generated native projects, force dependency resolutions, bypass peer validation, or suppress TypeScript/ESLint errors to pass checks.
 - The user temporarily approved ESLint 9.39.5 while the existing Expo lint stack excludes ESLint 10. Retain the latest compatible 9.x patch and revisit the exception when official stable ESLint 10 support arrives. See README.md.

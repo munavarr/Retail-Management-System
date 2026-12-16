@@ -45,10 +45,16 @@ export default {
   name: identity.name,
   slug: 'retail-management-system',
   version: '1.0.0',
-  platforms: ['android', 'ios'],
+  platforms: ['android', 'ios',"web"],
+  userInterfaceStyle: 'automatic',
   scheme: identity.scheme,
   android: { package: identity.identifier },
   ios: { bundleIdentifier: identity.identifier },
-  plugins: ['expo-router', ['expo-dev-client', { addGeneratedScheme: false }]],
+  plugins: [
+    'expo-router',
+    'expo-sqlite',
+    ['expo-dev-client', { addGeneratedScheme: false }],
+    ['expo-splash-screen', {}],
+  ],
   extra: { appEnv: environment },
 } satisfies ExpoConfig;

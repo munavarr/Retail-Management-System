@@ -6,13 +6,20 @@
     "expo": "~59.0.1",
     "expo-constants": "~59.0.0",
     "expo-dev-client": "~59.0.1",
+    "expo-font": "~59.0.0",
     "expo-linking": "~59.0.0",
     "expo-router": "~59.0.1",
+    "expo-splash-screen": "~59.0.0",
+    "expo-sqlite": "~59.0.1",
     "expo-status-bar": "~59.0.0",
+    "expo-system-ui": "~59.0.0",
+    "lucide-react-native": "^1.91.0",
     "react": "19.3.0",
     "react-native": "0.89.0",
     "react-native-safe-area-context": "~5.11.1",
-    "react-native-screens": "~4.31.0"
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.1",
+    "react-native-web": "0.22.0-rc.0"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
@@ -23,9 +30,10 @@
     "typescript": "~6.0.3"
   },
   "scripts": {
-    "start": "expo start",
+    "start": "EXPO_NO_REDIRECT_PAGE=1 expo start --go --tunnel",
     "android": "expo start --android",
     "ios": "expo start --ios",
+    "web": "expo start --web",
     "build:android:dev:local": "node scripts/build.mjs android development local",
     "build:android:dev:cloud": "node scripts/build.mjs android development cloud",
     "build:android:preview:local": "node scripts/build.mjs android preview local",
@@ -47,6 +55,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
+    "test:products": "node --test tests/products.test.mjs",
+    "test:sales": "node --test tests/sales.test.mjs",
     "validate": "pnpm typecheck && pnpm lint && pnpm format:check",
     "deps:check": "expo install --check",
     "doctor:expo": "pnpm dlx expo-doctor@1.21.9"
